@@ -84,7 +84,7 @@ mcp = [
 ]
 attestation = [
     "pyjwt[crypto]>=2.8,<3",
-    "cryptography>=42.0,<51",
+    "cryptography>=42.0,<52",
 ]
 langchain = [
     "langchain-core>=0.2,<2",
@@ -114,7 +114,7 @@ cli = [
     # checks a minisign signature. Both are imported when the CLI starts.
     # `fathom verify-chain` checks a log's checkpoint JWS tokens with pyjwt.
     "httpx>=0.24,<1",
-    "cryptography>=42.0,<51",
+    "cryptography>=42.0,<52",
     "pyjwt[crypto]>=2.8,<3",
 ]
 metrics = [
